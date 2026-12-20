@@ -1,0 +1,6 @@
+date,region,product,quantity,amount,currency
+2026-01-05,north,Laptop,2,1200.50,USD
+2026-01-18,south,Phone,5,3000,USD
+2026-02-02,north,Tablet,1,450,USD
+2026-02-14,west,Laptop,3,3601.5,USD
+2026-03-09,south,Phone,2,1199,USD
